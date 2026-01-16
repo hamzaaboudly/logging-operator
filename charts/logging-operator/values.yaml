@@ -390,7 +390,7 @@ testReceiver:
       memory: 25Mi
 
 # -- Extra manifests to deploy as an array
-extraManifests: []
+extraManifests: null
   # - apiVersion: v1
   #   kind: ConfigMap
   #   metadata:
