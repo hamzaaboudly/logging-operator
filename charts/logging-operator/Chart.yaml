@@ -1,7 +1,7 @@
 apiVersion: v2
 type: application
 name: logging-operator
-version: 0.0.0
+version: 5.3.0
 appVersion: latest
 kubeVersion: ">=1.22.0-0"
 description: Logging operator for Kubernetes based on Fluentd and Fluentbit.
@@ -15,7 +15,7 @@ sources:
   - https://github.com/kube-logging/helm-charts/tree/main/charts/logging-operator
 dependencies:
   - name: logging-operator-crds
-    version: 0.0.0
+    version: 5.3.0
     condition: logging-operator-crds.install
   - name: telemetry-controller
     version: ">=0.0.10"
